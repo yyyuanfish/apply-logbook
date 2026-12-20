@@ -1,0 +1,23 @@
+# Private settings and ledgers belong outside the checkout.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/README.zh-CN.md
+!/SKILL.md
+!/AGENTS.md
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/guide.md
+!/references/guide.zh-CN.md
+!/scripts/
+!/scripts/logbook.py
+!/scripts/notion_sync.py
+!/scripts/note_sync.py
+!/scripts/check_materials.py
+!/tests/
+!/tests/test_logbook.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ApplyLogbook"
+  short_description: "Track job applications, replies and interview deadlines"
+  default_prompt: "Use $apply-logbook to set up my private job tracker and show a dry run before any external action."
